@@ -2,6 +2,10 @@ import React from 'react';
 import Image from 'next/image';
 
 function ExperienceItem(props) {
+  const description = Array.isArray(props.description)
+    ? props.description
+    : [props.description];
+
   return (
     <div className='group flex flex-row mb-4 p-5 transition-all hover:bg-surface-200'>
       <div className='basis-1/4 mr-2'>
@@ -20,15 +24,22 @@ function ExperienceItem(props) {
           rel='noopener noreferrer'
           className='font-medium transition-all'
         >
-          {props.title} | {props.company}{' '}
+          {props.title}
+          {props.employmentType ? ` – ${props.employmentType}` : ''}
+          {' | '}
+          {props.company}
         </a>
         <div className='mb-2 text-surface-600'>
-          {props.startDate} - {props.endDate}
+          {props.startDate} – {props.endDate}
         </div>
-        <div className='text-surface-600 mb-4'>{props.description}</div>{' '}
+        <ul className='text-surface-600 mb-4 list-disc pl-5 space-y-1'>
+          {description.map(function (item, index) {
+            return <li key={index}>{item}</li>;
+          })}
+        </ul>
         <div className='flex flex-row flex-wrap'>
           {props.skills
-            ? props.skills.map(function (object, index) {
+            ? props.skills.map(function (object) {
                 return (
                   <div
                     key={object}

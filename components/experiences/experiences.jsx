@@ -12,6 +12,7 @@ const Experiences = (props) => {
           <ExperienceItem
             key={`${object.title}+${object.startDate}`}
             title={object.title}
+            employmentType={object.employmentType}
             company={object.company}
             href={object.href}
             startDate={object.startDate}
