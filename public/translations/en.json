@@ -1,7 +1,7 @@
 {
   "general": {
-    "name": "Ahmed Othman",
-    "headline": "Software Developer",
+    "name": "Ahmed Othman Youssef",
+    "headline": "Software Engineer",
     "profileImage": "/logos/profile.jpeg",
     "about": [
       "Hey there! 👋",
@@ -9,7 +9,7 @@
       " seeking challenging opportunities to leverage my skills. Committed to delivering high-quality solutions and contributing to innovative projects. Passionate about continuous learning and growth in software engineering principles and technologies."
     ],
     "socials": {
-      "email": "ahmed.othman.ghazzawi@mail.com",
+      "email": "ahmed.othman.ghazzawi@gmail.com",
       "resume": "https://drive.google.com/drive/folders/1ey_5apcpnXcHrGaZ6vd0d4q76HvDWhJ4?usp=drive_link",
       "linkedin": "https://www.linkedin.com/in/aothmang",
       "github": "https://github.com/ahmedoothman",
@@ -47,17 +47,17 @@
       "company": "Addicta",
       "href": "https://www.linkedin.com/company/addicta",
       "startDate": "Dec 2024",
-      "endDate": "Jan 2026",
+      "endDate": "Dec 2025",
       "description": [
-        "Developed and delivered 4 React Native mobile applications (Incompass, Bask, Wasel, and Marinoz) using React Native CLI, Redux, and React Native Paper.",
-        "Implemented reusable UI components, REST API integrations, and scalable state management across multiple client domains (hospitality, yacht rentals, and services)."
+        "Developed 4 React Native mobile apps (Incompass, Bask, Wasel, and Marinoz) with React Native CLI, Redux, and React Native Paper.",
+        "Built reusable UI components, REST API integrations, and scalable state management across client apps."
       ],
       "logo": "/logos/addicta_logo.jpeg",
       "skills": [
         "React JS",
         "Next JS",
         "React Native CLI",
-        "Tailwind",
+        "Tailwind CSS",
         "Redux",
         "React Native Paper"
       ]
@@ -67,20 +67,39 @@
       "employmentType": "Full-time",
       "company": "Kaizech",
       "href": "https://www.linkedin.com/company/kaizech-solutions",
-      "startDate": "May 2024",
-      "endDate": "Dec 2024",
+      "startDate": "Sep 2024",
+      "endDate": "Jan 2025",
       "description": [
-        "Built and maintained the admin dashboard using React.js, Next.js, Ant Design, Tailwind CSS, and Zustand in an agile environment.",
-        "Implemented responsive UI views, form validation, and API-driven data management workflows for internal operations."
+        "Built and maintained the admin dashboard using React.js, Next.js, Ant Design, Tailwind CSS, and Zustand."
       ],
       "logo": "/logos/kaizech-logo.png",
       "skills": [
         "React JS",
         "Next JS",
         "React Native CLI",
-        "Tailwind",
+        "Tailwind CSS",
         "Zustand",
         "Ant Design"
+      ]
+    },
+    {
+      "title": "Software Developer (Front-End)",
+      "employmentType": "Contract",
+      "company": "CITC - Helwan University",
+      "href": "https://www.linkedin.com/school/helwan-university",
+      "startDate": "Jul 2023",
+      "endDate": "Oct 2023",
+      "description": [
+        "Developed React front-end web apps for Helwan University: E-book Platform, Student Admission, Student Interview, and Student ID Card.",
+        "Supported the backend developer, gathered requirements, organized tasks, and ensured adherence to best practices."
+      ],
+      "logo": "/logos/helwan-logo.jpeg",
+      "skills": [
+        "React",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "REST APIs"
       ]
     }
   ],

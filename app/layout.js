@@ -4,8 +4,8 @@ import { Inter } from 'next/font/google';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata = {
-  title: 'Ahmed Othman',
-  description: 'Portfolio of Ahmed Othman',
+  title: 'Ahmed Othman Youssef',
+  description: 'Portfolio of Ahmed Othman Youssef',
 };
 
 export default function RootLayout({ children }) {
