@@ -5,7 +5,7 @@ import Image from 'next/image';
 
 const Header = (props) => {
   return (
-    <div className='lg:fixed h-screen basis-1.5/4 flex flex-col justify-between pb-48 self-center lg:self-auto'>
+    <div className='lg:fixed lg:max-w-[40%] lg:pr-6 h-screen basis-1.5/4 flex flex-col justify-between pb-48 self-center lg:self-auto'>
       <div className=''>
         {props.data.profileImage && (
           <div className='mb-6'>
@@ -19,7 +19,7 @@ const Header = (props) => {
             />
           </div>
         )}
-        <h1 className='text-5xl subpixel-antialiased tracking-wide'>
+        <h1 className='text-4xl subpixel-antialiased tracking-wide break-words'>
           {props.data.name}
         </h1>
         <h2 className='text-surface-600 pt-2 text-base font-normal tracking-wider'>

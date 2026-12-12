@@ -26,7 +26,7 @@ function ExperienceItem(props) {
         >
           {props.title}
           {props.employmentType ? ` – ${props.employmentType}` : ''}
-          {' | '}
+          {' @'}
           {props.company}
         </a>
         <div className='mb-2 text-surface-600'>
