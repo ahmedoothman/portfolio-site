@@ -22,14 +22,15 @@ function ExperienceItem(props) {
           href={props.href}
           target='_blank'
           rel='noopener noreferrer'
-          className='font-medium transition-all'
+          className='block transition-all'
         >
-          {props.title}
-          {props.employmentType ? ` – ${props.employmentType}` : ''}
-          {' @'}
-          {props.company}
+          <div className='font-medium'>{props.title}</div>
+          <div className='text-sm text-surface-600'>
+            {props.company}
+            {props.employmentType ? ` · ${props.employmentType}` : ''}
+          </div>
         </a>
-        <div className='mb-2 text-surface-600'>
+        <div className='mb-2 text-sm text-surface-600'>
           {props.startDate} – {props.endDate}
         </div>
         <ul className='text-surface-600 mb-4 list-disc pl-5 space-y-1'>
