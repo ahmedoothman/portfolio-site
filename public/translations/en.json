@@ -21,6 +21,26 @@
     {
       "title": "Software Engineer (React & React Native)",
       "employmentType": "Full-time",
+      "company": "Elarics",
+      "href": "https://www.linkedin.com/company/101521841/",
+      "startDate": "Dec 2026",
+      "endDate": "Present (Part-time: Jan 2026 – Nov 2026)",
+      "description": [
+        "Developing and maintaining the Medan mobile app (React Native) and admin dashboard (React.js, Next.js)."
+      ],
+      "logo": "/logos/vercel-white.png",
+      "skills": [
+        "React.js",
+        "Next.js",
+        "React Native",
+        "Zustand",
+        "Tailwind CSS",
+        "Ant Design"
+      ]
+    },
+    {
+      "title": "Software Engineer (React & React Native)",
+      "employmentType": "Full-time",
       "company": "Mrkoon",
       "href": "https://www.linkedin.com/company/mrkoon2030",
       "startDate": "Feb 2026",
@@ -116,6 +136,28 @@
   ],
   "projects": [
     {
+      "id": "quran-app",
+      "name": "Quran App - Tajweed (القرآن الكريم - بالتجويد)",
+      "shortDescription": "A full-featured Quran reading & Islamic companion mobile app with Madinah Mushaf, color-coded Tajweed, audio recitations, Prayer Times, Qibla compass, Azkar, and cloud sync.",
+      "description": "A cross-platform React Native mobile application for reading and studying the Holy Quran with authentic Madinah Mushaf layout, color-coded Tajweed rules, word-by-word pronunciation and Tafseer, offline audio recitations, memorization tracking, and daily reading streaks. Includes an Islamic Home hub with offline Prayer Times (per country/governorate with automatic DST), a live rotating Qibla compass, verified Hisn Al-Muslim Azkar, a digital Tasbeeh counter, and an Android Home Screen Widget. Backed by a custom Node.js + PostgreSQL API, FCM HTTP v1 push scheduler, Hot Updater OTA releases, and a React admin dashboard for version control, notifications, broadcast campaigns, feedback, and usage analytics.",
+      "mainImage": "/projects/quran-app/card-image.png",
+      "technologies": [
+        "React Native",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL",
+        "Firebase (FCM / Analytics / Crashlytics)",
+        "Zustand",
+        "Hot Updater OTA",
+        "React Query",
+        "Docker"
+      ],
+      "liveUrl": "https://admin.quran.realsofthouse.live",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.quranapp.taj",
+      "appStoreUrl": "https://apps.apple.com/app/id6842633676",
+      "stars": "0"
+    },
+    {
       "id": "mrkoon",
       "name": "Mrkoon",
       "shortDescription": "A digital platform connecting scrap traders with companies that have surplus materials, production waste, or industrial scrap.",
@@ -141,7 +183,12 @@
       "shortDescription": "Best Yacht Experience for you",
       "description": "Marinoz is a multi-platform service marketplace that includes a website, an owner dashboard, a user dashboard, and two mobile applications built with React Native (Owner App and User App).The platform allows service owners to create and manage marine and tourism-related services, while users can explore and book services such as yacht rentals, tours, events, water sports, accommodations, and custom experiences. Marinoz also offers e-commerce features, special packages, an in-app wallet, and a complaint/support system.The goal of the platform is to provide a complete, seamless experience for managing services and bookings across web and mobile.",
       "mainImage": "/projects/marinoz/card-image-2.png",
-      "technologies": ["React", "Tailwind CSS", "React Native", "Redux"],
+      "technologies": [
+        "React",
+        "Tailwind CSS",
+        "React Native",
+        "Redux"
+      ],
       "liveUrl": "https://beta.marinoz.com/en",
       "stars": "0",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.marinoz.user",
@@ -192,7 +239,10 @@
       "shortDescription": "Official meeting platform for RealSoftHouse instructors and students, designed for online learning and internal communication.",
       "description": "RSH Meet (RealSoftHouse Meet) is the official, dedicated meeting platform for RealSoftHouse instructors and students. Designed specifically for online learning and internal communication, it provides a reliable, secure environment for hosting and attending digital lectures. This app equips instructors with all the essential tools they need to manage their online classrooms effectively, ensuring a focused and interactive educational experience seamlessly from mobile devices.",
       "mainImage": "/projects/rsh-meet/app-preview.png",
-      "technologies": ["React Native", "Redux"],
+      "technologies": [
+        "React Native",
+        "Redux"
+      ],
       "stars": "0",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.meetrsh&hl=en",
       "appStoreUrl": "https://apps.apple.com/us/app/rsh-meet/id6765725459",
@@ -214,7 +264,12 @@
       "shortDescription": "Bask is a comprehensive vacation rental platform connecting property owners with travelers seeking seaside accommodations.",
       "description": "Bask is a multi-platform vacation rental marketplace that specializes in seaside properties for summer vacations. Property owners can list their units through an intuitive owner dashboard, where they submit detailed property information and amenities. The admin dashboard allows administrators to review and approve property listings before they become visible on the platform. Users can explore available properties through a responsive website and mobile application, utilizing advanced filtering options to find their perfect vacation spot. The platform includes comprehensive booking management, secure payment processing with multiple payment methods, user profile management, FAQ sections, push notifications, admin chat support, refund request handling, and account management features. The system ensures a seamless experience across web and mobile platforms for both property owners and vacation seekers.",
       "mainImage": "/projects/bask/card-image.png",
-      "technologies": ["React", "Tailwind CSS", "React Native", "Redux"],
+      "technologies": [
+        "React",
+        "Tailwind CSS",
+        "React Native",
+        "Redux"
+      ],
       "liveUrl": "https://baskeg.com/",
       "stars": "0",
       "mobileApps": [
@@ -235,7 +290,10 @@
       "shortDescription": "Wasel is a delivery platform connecting shippers with drivers for seamless shipment transportation.",
       "description": "Wasel is a mobile-only delivery platform that connects individuals needing to ship packages with available drivers. The app features two distinct user flows: one for shippers who create delivery requests by listing their shipments with pickup and delivery details, and another for drivers who browse available requests and accept deliveries they can fulfill. Key features include user/driver role switching, comprehensive dashboards for tracking shipments and earnings, profile management, driver rating and review system, secure account deletion, and real-time notifications. The platform ensures efficient logistics coordination between shippers and drivers through a streamlined mobile interface.",
       "mainImage": "/projects/wasel/card-image.png",
-      "technologies": ["React Native", "Redux"],
+      "technologies": [
+        "React Native",
+        "Redux"
+      ],
       "stars": "0",
       "mobileApps": [
         {
@@ -255,7 +313,11 @@
       "shortDescription": "InCompass is a real estate platform where organizations showcase and market new property developments in Egypt.",
       "description": "InCompass is a comprehensive real estate platform designed for property developers and organizations to showcase their new construction projects across Egypt. The platform allows organizations to list detailed information about their property units, including specifications, pricing, locations, and project timelines. Users can browse through various new developments, compare different properties, and request quotes directly from developers. The platform serves as a bridge between property developers and potential buyers, providing a streamlined way to discover and inquire about new construction projects in the Egyptian real estate market.",
       "mainImage": "/projects/incompass/card-image.png",
-      "technologies": ["React", "React Native", "Redux"],
+      "technologies": [
+        "React",
+        "React Native",
+        "Redux"
+      ],
       "liveUrl": "https://incompassonline.com/",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.incompassonline",
       "stars": "0"
@@ -330,7 +392,11 @@
       "shortDescription": "website for Sleep of Woodlands clinic providing sleep disorder treatment services in the USA.",
       "description": "Sleep of Woodlands is a website for a medical clinic specializing in sleep disorders and treatment services located in the United States. The website serves as an informational hub for patients seeking sleep-related healthcare services, providing details about the clinic's services, treatments, and contact information.",
       "mainImage": "/projects/sleep-of-woodlands/card-image.png",
-      "technologies": ["HTML", "CSS", "JavaScript"],
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
       "liveUrl": "https://ahmedoothman.github.io/Sleepofwood/index.html",
       "stars": "0"
     }
