@@ -157,6 +157,25 @@
   ],
   "projects": [
     {
+      "id": "milestoneng",
+      "name": "MileStone Engineering",
+      "shortDescription": "Bilingual (EN/AR) corporate website and live Firebase CMS admin console for an MEP engineering and healthcare facility management firm operating across Egypt and Saudi Arabia.",
+      "description": "Official bilingual (English LTR & Arabic RTL) corporate platform for MileStone Engineering, an electromechanical (MEP) contracting and healthcare facility management company operating in New Cairo, Egypt and Jeddah, Saudi Arabia. Features a multi-page architectural showcase covering 6 core MEP systems, a 6-stage Hospital Upgrade Blueprint, 36 searchable regional projects, a 29-client logo wall, an interactive field execution gallery with lightbox, and system-aware dark mode with a custom brass accent palette. Backed by a dedicated admin subdomain (admin.milestoneng.com) powered by Firebase Auth & Cloud Firestore for live management of the home hero slider, photo gallery, projects, offices, KPIs, clients, and incoming inquiries—with client-side WebP compression, strict Firestore RBAC security rules, SEO/AEO optimization (JSON-LD, sitemap, robots, llms.txt), Dockerized deployment behind Caddy, and GitHub Actions CI/CD with Telegram alerts.",
+      "mainImage": "/projects/milestoneng/card-image.png",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Firebase Auth",
+        "Cloud Firestore",
+        "Docker",
+        "Caddy",
+        "GitHub Actions"
+      ],
+      "liveUrl": "https://milestoneng.com",
+      "stars": "0"
+    },
+    {
       "id": "quran-app",
       "name": "Quran App - Tajweed (القرآن الكريم - بالتجويد)",
       "shortDescription": "A full-featured Quran reading & Islamic companion mobile app with Madinah Mushaf, color-coded Tajweed, audio recitations, Prayer Times, Qibla compass, Azkar, and cloud sync.",
