@@ -7,10 +7,10 @@ const Experiences = (props) => {
       <h2 className='mb-8 visible lg:invisible font-medium tracking-widest'>
         Experiences
       </h2>
-      {props.data.map(function (object, index) {
+      {props.data.map(function (object) {
         return (
           <ExperienceItem
-            key={`${object.title}+${object.startDate}`}
+            key={`${object.company}+${object.title || ''}+${object.startDate || (object.roles && object.roles[0] ? object.roles[0].startDate : '')}`}
             title={object.title}
             employmentType={object.employmentType}
             company={object.company}
@@ -20,6 +20,7 @@ const Experiences = (props) => {
             description={object.description}
             logo={object.logo}
             skills={object.skills}
+            roles={object.roles}
           />
         );
       })}

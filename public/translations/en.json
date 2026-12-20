@@ -19,23 +19,44 @@
   },
   "experiences": [
     {
-      "title": "Software Engineer (React & React Native)",
-      "employmentType": "Full-time",
       "company": "Elarics",
       "href": "https://www.linkedin.com/company/101521841/",
-      "startDate": "Dec 2026",
-      "endDate": "Present (Part-time: Jan 2026 – Nov 2026)",
-      "description": [
-        "Developing and maintaining the Medan mobile app (React Native) and admin dashboard (React.js, Next.js)."
-      ],
-      "logo": "/logos/vercel-white.png",
-      "skills": [
-        "React.js",
-        "Next.js",
-        "React Native",
-        "Zustand",
-        "Tailwind CSS",
-        "Ant Design"
+      "logo": "/logos/elarics-logo.png",
+      "roles": [
+        {
+          "title": "Software Engineer (React & React Native)",
+          "employmentType": "Full-time",
+          "startDate": "Dec 2026",
+          "endDate": "Present",
+          "description": [
+            "Developing and maintaining the Medan mobile app (React Native) and admin dashboard (React.js, Next.js)."
+          ],
+          "skills": [
+            "React.js",
+            "Next.js",
+            "React Native",
+            "Zustand",
+            "Tailwind CSS",
+            "Ant Design"
+          ]
+        },
+        {
+          "title": "Software Engineer (React & React Native)",
+          "employmentType": "Part-time",
+          "startDate": "Jan 2026",
+          "endDate": "Nov 2026",
+          "description": [
+            "Developed and maintained the Medan mobile app (React Native) and admin dashboard (React.js, Next.js)."
+          ],
+          "skills": [
+            "React.js",
+            "Next.js",
+            "React Native",
+            "Zustand",
+            "Tailwind CSS",
+            "Ant Design"
+          ]
+        }
       ]
     },
     {
