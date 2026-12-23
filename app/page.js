@@ -7,12 +7,22 @@ import Experiences from '@/components/experiences/experiences';
 import Contact from '@/components/contact';
 import { getData, getProjects } from '@/lib/portfolio';
 
-// Projects whose covers stand along the bottom of the hero, left to right.
-const HERO = ['rsh-meet', 'marinoz', 'milestoneng', 'InCompass', 'wasel'];
+// Projects along the bottom of the hero, left to right: [id, gallery image to show instead of the cover].
+const HERO = [
+  ['rsh-meet'],
+  ['marinoz'],
+  ['milestoneng'],
+  ['marinoz', '/projects/marinoz/gallery/1798038154386-4dfc75.webp'], // the Owner App
+  ['wasel'],
+];
 
 export default async function Home() {
   const [data, projects] = await Promise.all([getData(), getProjects()]);
-  const hero = HERO.map((id) => projects.find((p) => p.id === id)).filter((p) => p?.cover);
+  const hero = HERO.map(([id, src]) => {
+    const project = projects.find((p) => p.id === id);
+    const image = src ? project?.gallery.find((i) => i.src === src) : project?.cover;
+    return image && { id, name: project.name, image };
+  }).filter(Boolean);
   const about = data.general.about.slice(1).map((t) => t.trim()).join(' ');
 
   return (
@@ -26,8 +36,8 @@ export default async function Home() {
         </div>
         <div className='lineup'>
           {hero.map((p) => (
-            <Link key={p.id} href={`/projects/${p.id}`} className={deviceKind(p.cover)} aria-label={p.name}>
-              <Device image={p.cover} alt='' sizes='380px' priority />
+            <Link key={p.image.src} href={`/projects/${p.id}`} className={deviceKind(p.image)} aria-label={p.name}>
+              <Device image={p.image} alt='' sizes='380px' priority />
             </Link>
           ))}
         </div>

@@ -219,7 +219,7 @@
       "id": "marinoz",
       "name": "Marinoz",
       "shortDescription": "Two React Native apps for a yacht and sea-tourism marketplace: one for customers, one for service owners.",
-      "description": "Marinoz is a marketplace for yacht rentals and sea tourism. I built its two mobile apps in React Native. In the User App, customers browse and book yachts, tours, events, water sports and accommodation, or request a custom trip, with an in-app wallet, wishlists and support, in four languages. In the Owner App, service owners manage their listings, bookings and business. The company website is linked for context and is not part of my work.",
+      "description": "Marinoz is a marketplace for yacht rentals and sea tourism. I built its two mobile apps in React Native. In the User App, customers browse and book yachts, tours, events, water sports and accommodation, or request a custom trip, with an in-app wallet, wishlists and support, in four languages. In the Owner App, service owners manage yachts, tours, rentals, events and suites, confirm bookings and follow their earnings. The Owner App screenshots show sample data. The company website is linked for context and is not part of my work.",
       "mainImage": "/projects/marinoz/card-image-2.png",
       "technologies": [
         "React Native",
