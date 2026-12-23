@@ -7,7 +7,7 @@ const body = Hanken_Grotesk({ subsets: ['latin'], variable: '--body' });
 export const metadata = {
   title: 'Ahmed Othman Youssef',
   description:
-    'Ahmed Othman Youssef, software engineer building web and mobile apps with React, Next.js and React Native.',
+    'Ahmed Othman Youssef, full-stack MERN engineer building web, mobile and backend products with React, React Native, Node.js and NestJS.',
 };
 
 export default function RootLayout({ children }) {

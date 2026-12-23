@@ -8,7 +8,7 @@ import Contact from '@/components/contact';
 import { getData, getProjects } from '@/lib/portfolio';
 
 // Projects whose covers stand along the bottom of the hero, left to right.
-const HERO = ['InCompass', 'quran-app', 'marinoz', 'wasel', 'milestoneng'];
+const HERO = ['InCompass', 'rsh-meet', 'marinoz', 'wasel', 'milestoneng'];
 
 export default async function Home() {
   const [data, projects] = await Promise.all([getData(), getProjects()]);
@@ -21,7 +21,7 @@ export default async function Home() {
         <SiteHeader data={data.general} />
         <StretchName name={data.general.name} />
         <div className='intro'>
-          <p className='lead'>{data.general.headline} for web and mobile, working in React, Next.js and React Native.</p>
+          <p className='lead'>{data.general.headline} working across web, mobile and backend with the MERN stack, React Native and NestJS.</p>
           <p>{about}</p>
         </div>
         <div className='lineup'>

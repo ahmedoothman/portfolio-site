@@ -6,7 +6,21 @@
     "color": "#e8c66b"
   },
   "mrkoon": {
-    "color": "#4cb963"
+    "color": "#4cb963",
+    "images": [
+      {
+        "src": "/projects/mrkoon/gallery/1798034531307-df2c29.webp",
+        "width": 2000,
+        "height": 1125,
+        "caption": "The mobile app on the new website"
+      },
+      {
+        "src": "/projects/mrkoon/gallery/1798034531451-89de1a.webp",
+        "width": 2000,
+        "height": 1125,
+        "caption": "How the scrap auctions work"
+      }
+    ]
   },
   "marinoz": {
     "color": "#3f8cf0",
@@ -18,30 +32,79 @@
     ],
     "images": [
       {
-        "src": "/projects/marinoz/gallery/1798032775278-8af739.webp",
-        "width": 1440,
-        "height": 860,
-        "caption": "Yacht listings with filters"
+        "src": "/projects/marinoz/gallery/1798034529533-e3479a.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Welcome screen"
       },
       {
-        "src": "/projects/marinoz/gallery/1798032775385-d2d937.webp",
-        "width": 1440,
-        "height": 860,
-        "caption": "Yacht rentals hub"
+        "src": "/projects/marinoz/gallery/1798034529723-89c853.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Home with featured yachts"
+      },
+      {
+        "src": "/projects/marinoz/gallery/1798034529911-66fc1c.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Yacht rentals with search and filters"
+      },
+      {
+        "src": "/projects/marinoz/gallery/1798034530176-db21ea.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Yacht details and booking"
+      },
+      {
+        "src": "/projects/marinoz/gallery/1798034530339-006e0e.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Plan a custom tour"
+      },
+      {
+        "src": "/projects/marinoz/gallery/1798034530467-ac09c8.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "English, Arabic, German and Russian"
+      },
+      {
+        "src": "/projects/marinoz/gallery/1798034530660-1017f8.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Sign up, log in or continue as a guest"
       },
       {
         "src": "/projects/marinoz/gallery/1798032775514-59ff7e.webp",
         "width": 1440,
         "height": 860,
-        "caption": "Tours hub"
+        "caption": "Company website, for context: tours hub"
       },
       {
         "src": "/projects/marinoz/gallery/1798032775686-d0bd4e.webp",
         "width": 1440,
         "height": 860,
-        "caption": "Destination page"
+        "caption": "Company website, for context: destination page"
+      },
+      {
+        "src": "/projects/marinoz/gallery/1798034530885-5f3a0b.webp",
+        "width": 2000,
+        "height": 1125,
+        "caption": "Company website, for context: top destinations"
+      },
+      {
+        "src": "/projects/marinoz/gallery/1798034531057-6e1d39.webp",
+        "width": 2000,
+        "height": 1125,
+        "caption": "Company website, for context: featured yachts"
+      },
+      {
+        "src": "/projects/marinoz/gallery/1798034531169-ff788f.webp",
+        "width": 1440,
+        "height": 810,
+        "caption": "Company website, for context: yacht details"
       }
-    ]
+    ],
+    "cover": "/projects/marinoz/gallery/1798034529723-89c853.webp"
   },
   "medan-global": {
     "color": "#cf9a3c"
@@ -143,9 +206,9 @@
     ],
     "images": [
       {
-        "src": "/projects/bask/gallery/1798030534559-223577.webp",
+        "src": "/projects/bask/gallery/1798034529300-28d9db.webp",
         "width": 1080,
-        "height": 2400,
+        "height": 1980,
         "caption": "Browse and search stays"
       },
       {
@@ -258,7 +321,15 @@
     ]
   },
   "InCompass": {
-    "color": "#30246b"
+    "color": "#30246b",
+    "images": [
+      {
+        "src": "/projects/incompass/gallery/1798034531608-f793b6.webp",
+        "width": 2000,
+        "height": 1125,
+        "caption": "Services overview"
+      }
+    ]
   },
   "helwan-university-ebook-platform": {
     "color": "#24508f",

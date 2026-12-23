@@ -1,12 +1,11 @@
 {
   "general": {
     "name": "Ahmed Othman Youssef",
-    "headline": "Software Engineer",
+    "headline": "Full-stack software engineer",
     "profileImage": "/logos/profile.jpeg",
     "about": [
       "Hey there! 👋",
-      "I am a software engineer with experience in full-stack development (MERN Stack, React Native)",
-      " seeking challenging opportunities to leverage my skills. Committed to delivering high-quality solutions and contributing to innovative projects. Passionate about continuous learning and growth in software engineering principles and technologies."
+      "I am a full-stack MERN engineer (MongoDB, Express, React, Node.js) who builds products end to end: web apps in React and Next.js, mobile apps in React Native, and the backends behind them in Node.js and NestJS. My work ranges from apps on the App Store and Google Play to admin dashboards and a university admission system that handled more than 35,000 students."
     ],
     "socials": {
       "email": "ahmed.othman.ghazzawi@gmail.com",
@@ -219,16 +218,19 @@
     {
       "id": "marinoz",
       "name": "Marinoz",
-      "shortDescription": "Best Yacht Experience for you",
-      "description": "Marinoz is a multi-platform service marketplace that includes a website, an owner dashboard, a user dashboard, and two mobile applications built with React Native (Owner App and User App).The platform allows service owners to create and manage marine and tourism-related services, while users can explore and book services such as yacht rentals, tours, events, water sports, accommodations, and custom experiences. Marinoz also offers e-commerce features, special packages, an in-app wallet, and a complaint/support system.The goal of the platform is to provide a complete, seamless experience for managing services and bookings across web and mobile.",
+      "shortDescription": "Two React Native apps for a yacht and sea-tourism marketplace: one for customers, one for service owners.",
+      "description": "Marinoz is a marketplace for yacht rentals and sea tourism. I built its two mobile apps in React Native. In the User App, customers browse and book yachts, tours, events, water sports and accommodation, or request a custom trip, with an in-app wallet, wishlists and support, in four languages. In the Owner App, service owners manage their listings, bookings and business. The company website is linked for context and is not part of my work.",
       "mainImage": "/projects/marinoz/card-image-2.png",
       "technologies": [
-        "React",
-        "Tailwind CSS",
         "React Native",
-        "Redux"
+        "Redux",
+        "React Query",
+        "Apollo GraphQL",
+        "Firebase Cloud Messaging",
+        "React Native Paper",
+        "i18next"
       ],
-      "liveUrl": "https://beta.marinoz.com/en",
+      "websiteUrl": "https://beta.marinoz.com/en",
       "stars": "0",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.marinoz.user",
       "appStoreUrl": "https://apps.apple.com/us/app/marinoz/id6761281830",
@@ -283,6 +285,7 @@
         "Redux"
       ],
       "stars": "0",
+      "websiteUrl": "https://realsofthouse.com",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.meetrsh&hl=en",
       "appStoreUrl": "https://apps.apple.com/us/app/rsh-meet/id6765725459",
       "mobileApps": [
