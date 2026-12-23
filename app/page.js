@@ -1,31 +1,42 @@
-import React from 'react';
-import About from '@/components/about';
-import Education from '@/components/education/education';
+import Link from 'next/link';
+import SiteHeader from '@/components/site-header';
+import StretchName from '@/components/stretch-name';
+import Work from '@/components/work/work';
+import Device, { deviceKind } from '@/components/work/device';
 import Experiences from '@/components/experiences/experiences';
-import Header from '@/components/header';
-import Projects from '@/components/projects/projects';
-import Credits from '@/components/credits';
-import { promises as fs } from 'fs';
+import Contact from '@/components/contact';
+import { getData, getProjects } from '@/lib/portfolio';
+
+// Projects whose covers stand along the bottom of the hero, left to right.
+const HERO = ['InCompass', 'quran-app', 'marinoz', 'wasel', 'milestoneng'];
 
 export default async function Home() {
-  const file = await fs.readFile(
-    process.cwd() + '/public/translations/en.json',
-    'utf-8'
-  );
-  const data = JSON.parse(file);
+  const [data, projects] = await Promise.all([getData(), getProjects()]);
+  const hero = HERO.map((id) => projects.find((p) => p.id === id)).filter((p) => p?.cover);
+  const about = data.general.about.slice(1).map((t) => t.trim()).join(' ');
 
   return (
-    <main className='flex min-h-screen flex-col items-center py-24 px-6 lg:px-24'>
-      <div className='z-2 w-full max-w-5xl font-mono text-sm flex flex-col lg:flex-row justify-between'>
-        <Header data={data.general}></Header>
-        <div className='lg:pl-[50%]'>
-          <About data={data.general}></About>
-          <Experiences data={data.experiences}></Experiences>
-          <Education data={data.education}></Education>
-          <Projects data={data.projects}></Projects>
-          <Credits data={data.general}></Credits>
+    <>
+      <div className='hero'>
+        <SiteHeader data={data.general} />
+        <StretchName name={data.general.name} />
+        <div className='intro'>
+          <p className='lead'>{data.general.headline} for web and mobile, working in React, Next.js and React Native.</p>
+          <p>{about}</p>
+        </div>
+        <div className='lineup'>
+          {hero.map((p) => (
+            <Link key={p.id} href={`/projects/${p.id}`} className={deviceKind(p.cover)} aria-label={p.name}>
+              <Device image={p.cover} alt='' sizes='(max-width: 760px) 70vw, 40vw' priority />
+            </Link>
+          ))}
         </div>
       </div>
-    </main>
+      <main>
+        <Work projects={projects} />
+        <Experiences data={data.experiences} education={data.education} />
+      </main>
+      <Contact data={data.general} />
+    </>
   );
 }

@@ -15,6 +15,15 @@ This is a personal portfolio website built with Next.js, React, and Tailwind CSS
 - Social media integration
 - Imprint and privacy policy pages
 
+## Adding project screenshots
+
+1. Run `yarn dev` and open [localhost:3000/studio](http://localhost:3000/studio).
+2. Pick a project, then drop, choose or paste screenshots.
+3. Add captions, reorder, or set one as the cover. Use **Check links** to find dead links and mark them offline.
+4. Commit and push `public/projects` and `content/project-media.json` to publish.
+
+Images are resized, converted to WebP and stored in this repo. The studio and its API only work in development; both return 404 on the deployed site.
+
 ## Technologies Used
 
 - **Framework**: Next.js (App Router)
@@ -26,12 +35,12 @@ This is a personal portfolio website built with Next.js, React, and Tailwind CSS
 
 ```
 ├── app/               # Next.js app router pages
-│   ├── projects/[id]/ # Dynamic project detail pages
+│   ├── projects/[id]/ # Project detail pages
+│   ├── studio/        # Local-only screenshot uploader
+│   └── api/studio/    # Local-only upload API
 ├── components/        # Reusable UI components
-│   ├── education/     # Education section components
-│   ├── experiences/   # Experience section components
-│   ├── projects/      # Project section components
-│   └── volunteering/  # Volunteering section components
+├── content/           # Screenshots, cover, colour and offline links per project
+├── lib/               # Loads and combines portfolio data
 ├── public/            # Static assets
 │   ├── logos/         # Logo images
 │   ├── projects/      # Project images and assets

@@ -1,127 +1,120 @@
 import React from 'react';
 import Image from 'next/image';
 
-function RoleSkills({ skills }) {
-  if (!skills || skills.length === 0) return null;
+const MONTHS = {
+  jan: 0,
+  feb: 1,
+  mar: 2,
+  apr: 3,
+  may: 4,
+  jun: 5,
+  jul: 6,
+  aug: 7,
+  sep: 8,
+  oct: 9,
+  nov: 10,
+  dec: 11,
+};
+
+function parseMonthYear(value) {
+  if (!value) return null;
+  const trimmed = value.trim().toLowerCase();
+  if (trimmed === 'present') {
+    const now = new Date();
+    return { year: now.getFullYear(), month: now.getMonth() };
+  }
+  const parts = trimmed.split(/\s+/);
+  if (parts.length < 2) return null;
+  const monthKey = parts[0].slice(0, 3);
+  const year = parseInt(parts[1], 10);
+  if (!(monthKey in MONTHS) || Number.isNaN(year)) return null;
+  return { year, month: MONTHS[monthKey] };
+}
+
+function getInclusiveMonths(start, end) {
+  if (!start || !end) return 0;
+  const diff = (end.year - start.year) * 12 + (end.month - start.month) + 1;
+  return diff > 0 ? diff : 0;
+}
+
+function formatDuration(totalMonths) {
+  if (totalMonths <= 0) return '';
+  const years = Math.floor(totalMonths / 12);
+  const months = totalMonths % 12;
+  const parts = [];
+  if (years > 0) parts.push(`${years} ${years === 1 ? 'yr' : 'yrs'}`);
+  if (months > 0) parts.push(`${months} ${months === 1 ? 'mo' : 'mos'}`);
+  return parts.join(' ');
+}
+
+function getRangeDuration(startDate, endDate) {
+  return formatDuration(
+    getInclusiveMonths(parseMonthYear(startDate), parseMonthYear(endDate))
+  );
+}
+
+function getRolesTotalDuration(roles) {
+  let minStart = null;
+  let maxEnd = null;
+  for (const role of roles) {
+    const start = parseMonthYear(role.startDate);
+    const end = parseMonthYear(role.endDate);
+    if (start) {
+      const startIndex = start.year * 12 + start.month;
+      if (!minStart || startIndex < minStart.year * 12 + minStart.month) {
+        minStart = start;
+      }
+    }
+    if (end) {
+      const endIndex = end.year * 12 + end.month;
+      if (!maxEnd || endIndex > maxEnd.year * 12 + maxEnd.month) {
+        maxEnd = end;
+      }
+    }
+  }
+  return formatDuration(getInclusiveMonths(minStart, maxEnd));
+}
+
+function Role({ role }) {
+  const description = [].concat(role.description || []);
+  const duration = getRangeDuration(role.startDate, role.endDate);
   return (
-    <div className='flex flex-row flex-wrap'>
-      {skills.map(function (skill) {
-        return (
-          <div
-            key={skill}
-            className='bg-surface-400 py-1 px-3 rounded-full text-xs mr-2 mb-2'
-          >
-            {skill}
-          </div>
-        );
-      })}
+    <div className='role'>
+      <h4>{role.title}</h4>
+      <p className='meta'>
+        {[role.employmentType, `${role.startDate} – ${role.endDate}`, duration]
+          .filter(Boolean)
+          .join(' · ')}
+      </p>
+      <ul>
+        {description.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
+      {role.skills?.length > 0 && <p className='skills'>{role.skills.join(', ')}</p>}
     </div>
   );
 }
 
 function ExperienceItem(props) {
-  const hasMultipleRoles = Array.isArray(props.roles) && props.roles.length > 0;
-
-  if (hasMultipleRoles) {
-    return (
-      <div className='group flex flex-row mb-4 p-5 transition-all hover:bg-surface-200'>
-        <div className='basis-1/4 mr-2'>
-          <Image
-            src={props.logo}
-            alt='Company Logo'
-            width={70}
-            height={70}
-            className='object-contain object-top pt-2'
-          />
-        </div>
-        <div className='basis-3/4'>
-          <a
-            href={props.href}
-            target='_blank'
-            rel='noopener noreferrer'
-            className='block font-medium mb-3 transition-all hover:underline'
-          >
-            {props.company}
-          </a>
-          <div className='flex flex-col'>
-            {props.roles.map(function (role, index) {
-              const roleDescription = Array.isArray(role.description)
-                ? role.description
-                : [role.description];
-              const isLast = index === props.roles.length - 1;
-
-              return (
-                <div
-                  key={`${role.title}-${role.employmentType}-${role.startDate}`}
-                  className='relative pl-5'
-                >
-                  <span className='absolute left-0 top-2 h-2 w-2 rounded-full bg-surface-600' />
-                  {!isLast && (
-                    <span className='absolute left-[3px] top-4 bottom-0 w-px bg-surface-400' />
-                  )}
-                  <div className={isLast ? '' : 'pb-5'}>
-                    <div className='font-medium'>{role.title}</div>
-                    <div className='text-sm text-surface-600'>
-                      {role.employmentType}
-                    </div>
-                    <div className='mb-2 text-sm text-surface-600'>
-                      {role.startDate} – {role.endDate}
-                    </div>
-                    <ul className='text-surface-600 mb-3 list-disc pl-5 space-y-1'>
-                      {roleDescription.map(function (item, i) {
-                        return <li key={i}>{item}</li>;
-                      })}
-                    </ul>
-                    <RoleSkills skills={role.skills} />
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      </div>
-    );
-  }
-
-  const description = Array.isArray(props.description)
-    ? props.description
-    : [props.description];
+  const roles = props.roles?.length ? props.roles : [props];
+  const total = roles.length > 1 ? getRolesTotalDuration(roles) : '';
 
   return (
-    <div className='group flex flex-row mb-4 p-5 transition-all hover:bg-surface-200'>
-      <div className='basis-1/4 mr-2'>
-        <Image
-          src={props.logo}
-          alt='Company Logo'
-          width={70}
-          height={70}
-          className='object-contain object-top pt-2'
-        />
+    <article className='job'>
+      <a href={props.href} target='_blank' rel='noopener noreferrer'>
+        <Image src={props.logo} alt='' width={56} height={56} />
+        <span>
+          <h3>{props.company}</h3>
+          {total && <small>{total}</small>}
+        </span>
+      </a>
+      <div>
+        {roles.map((role) => (
+          <Role key={`${role.title}-${role.startDate}`} role={role} />
+        ))}
       </div>
-      <div className='basis-3/4'>
-        <a
-          href={props.href}
-          target='_blank'
-          rel='noopener noreferrer'
-          className='block transition-all'
-        >
-          <div className='font-medium'>{props.title}</div>
-          <div className='text-sm text-surface-600'>
-            {props.company}
-            {props.employmentType ? ` · ${props.employmentType}` : ''}
-          </div>
-        </a>
-        <div className='mb-2 text-sm text-surface-600'>
-          {props.startDate} – {props.endDate}
-        </div>
-        <ul className='text-surface-600 mb-4 list-disc pl-5 space-y-1'>
-          {description.map(function (item, index) {
-            return <li key={index}>{item}</li>;
-          })}
-        </ul>
-        <RoleSkills skills={props.skills} />
-      </div>
-    </div>
+    </article>
   );
 }
 

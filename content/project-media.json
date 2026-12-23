@@ -1,0 +1,165 @@
+{
+  "milestoneng": {
+    "color": "#2f93a5"
+  },
+  "quran-app": {
+    "color": "#e8c66b"
+  },
+  "mrkoon": {
+    "color": "#4cb963"
+  },
+  "marinoz": {
+    "color": "#3f8cf0",
+    "offline": [
+      "https://play.google.com/store/apps/details?id=com.marinoz.user",
+      "https://apps.apple.com/us/app/marinoz/id6761281830",
+      "https://play.google.com/store/apps/details?id=com.marinoz.owner",
+      "https://apps.apple.com/us/app/marinoz-owner/id6761278325"
+    ]
+  },
+  "medan-global": {
+    "color": "#cf9a3c"
+  },
+  "rsh-meet": {
+    "color": "#23bcd4"
+  },
+  "bask": {
+    "color": "#f0ab8c",
+    "offline": [
+      "https://baskeg.com/"
+    ],
+    "images": [
+      {
+        "src": "/projects/bask/gallery/1798030534559-223577.webp",
+        "width": 1080,
+        "height": 2400,
+        "caption": "Browse and search stays"
+      },
+      {
+        "src": "/projects/bask/gallery/1798030534685-cda1ba.webp",
+        "width": 1080,
+        "height": 2400,
+        "caption": "Log in by email or phone"
+      },
+      {
+        "src": "/projects/bask/gallery/1798030534817-b27818.webp",
+        "width": 1080,
+        "height": 2400,
+        "caption": "Create an account"
+      },
+      {
+        "src": "/projects/bask/gallery/1798030534972-36d98d.webp",
+        "width": 1080,
+        "height": 2400,
+        "caption": "Reset a password"
+      },
+      {
+        "src": "/projects/bask/gallery/1798030535123-3738f2.webp",
+        "width": 1080,
+        "height": 2400,
+        "caption": "Profile and account menu"
+      },
+      {
+        "src": "/projects/bask/gallery/1798030535267-ac8239.webp",
+        "width": 1080,
+        "height": 2400,
+        "caption": "English and Arabic language options"
+      }
+    ]
+  },
+  "wasel": {
+    "color": "#f39345",
+    "images": [
+      {
+        "src": "/projects/wasel/gallery/1798030535378-c47a02.webp",
+        "width": 1080,
+        "height": 2400,
+        "caption": "Onboarding: pickup from your location"
+      },
+      {
+        "src": "/projects/wasel/gallery/1798030535486-4a7412.webp",
+        "width": 1080,
+        "height": 2400,
+        "caption": "Onboarding: request a shipment"
+      },
+      {
+        "src": "/projects/wasel/gallery/1798030535629-6305a1.webp",
+        "width": 1080,
+        "height": 2400,
+        "caption": "Onboarding: find the nearest driver"
+      },
+      {
+        "src": "/projects/wasel/gallery/1798030535757-e693a4.webp",
+        "width": 1080,
+        "height": 2400,
+        "caption": "Choose a role: shipper or driver"
+      },
+      {
+        "src": "/projects/wasel/gallery/1798030535906-ff6f61.webp",
+        "width": 1108,
+        "height": 2400,
+        "caption": "New shipment: set a price"
+      },
+      {
+        "src": "/projects/wasel/gallery/1798030536061-dce427.webp",
+        "width": 1108,
+        "height": 2400,
+        "caption": "Instant transport request"
+      },
+      {
+        "src": "/projects/wasel/gallery/1798030536218-172c0f.webp",
+        "width": 1108,
+        "height": 2400,
+        "caption": "Driver view: accept or decline a shipment"
+      },
+      {
+        "src": "/projects/wasel/gallery/1798030536375-d998e5.webp",
+        "width": 1108,
+        "height": 2400,
+        "caption": "Collect payment on delivery"
+      },
+      {
+        "src": "/projects/wasel/gallery/1798030536516-cc1ec8.webp",
+        "width": 1108,
+        "height": 2400,
+        "caption": "Shipment delivered"
+      },
+      {
+        "src": "/projects/wasel/gallery/1798030536691-7e9412.webp",
+        "width": 1108,
+        "height": 2400,
+        "caption": "Driver home screen"
+      },
+      {
+        "src": "/projects/wasel/gallery/1798030536834-dfd66d.webp",
+        "width": 1108,
+        "height": 2400,
+        "caption": "Chat between shipper and driver"
+      },
+      {
+        "src": "/projects/wasel/gallery/1798030536997-9e2e83.webp",
+        "width": 1108,
+        "height": 2400,
+        "caption": "Notifications"
+      }
+    ]
+  },
+  "InCompass": {
+    "color": "#30246b"
+  },
+  "helwan-university-ebook-platform": {
+    "color": "#24508f"
+  },
+  "helwan-university-student-admission": {
+    "color": "#a9c4f2"
+  },
+  "helwan-university-student-interview": {
+    "color": "#e98a9d"
+  },
+  "helwan-university-student-id-card": {
+    "color": "#f2cb4e"
+  },
+  "sleep-of-woodlands": {
+    "color": "#4a4470"
+  }
+}

@@ -1,31 +1,25 @@
-import React from 'react';
 import ExperienceItem from './experience-item';
 
-const Experiences = (props) => {
+export default function Experiences({ data, education }) {
   return (
-    <div data-section id='experiences' className='mb-16'>
-      <h2 className='mb-8 visible lg:invisible font-medium tracking-widest'>
-        Experiences
-      </h2>
-      {props.data.map(function (object) {
-        return (
-          <ExperienceItem
-            key={`${object.company}+${object.title || ''}+${object.startDate || (object.roles && object.roles[0] ? object.roles[0].startDate : '')}`}
-            title={object.title}
-            employmentType={object.employmentType}
-            company={object.company}
-            href={object.href}
-            startDate={object.startDate}
-            endDate={object.endDate}
-            description={object.description}
-            logo={object.logo}
-            skills={object.skills}
-            roles={object.roles}
-          />
-        );
-      })}
-    </div>
+    <section id='experience' className='band experience'>
+      <h2>Experience</h2>
+      {data.map((job) => (
+        <ExperienceItem key={`${job.company}-${job.startDate || job.roles?.[0]?.startDate}`} {...job} />
+      ))}
+      <h2 className='sub'>Education</h2>
+      {education.map((item) => (
+        <article className='job' key={item.subject}>
+          <a href={item.href} target='_blank' rel='noopener noreferrer'>
+            <h3>{item.university}</h3>
+          </a>
+          <div className='role'>
+            <h4>{item.subject}, {item.degree}</h4>
+            <p className='meta'>{[item.startDate, item.endDate].filter(Boolean).join(' – ')}</p>
+            <p>{item.description}</p>
+          </div>
+        </article>
+      ))}
+    </section>
   );
-};
-
-export default Experiences;
+}
