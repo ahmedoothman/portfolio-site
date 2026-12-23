@@ -15,13 +15,126 @@
       "https://apps.apple.com/us/app/marinoz/id6761281830",
       "https://play.google.com/store/apps/details?id=com.marinoz.owner",
       "https://apps.apple.com/us/app/marinoz-owner/id6761278325"
+    ],
+    "images": [
+      {
+        "src": "/projects/marinoz/gallery/1798032775278-8af739.webp",
+        "width": 1440,
+        "height": 860,
+        "caption": "Yacht listings with filters"
+      },
+      {
+        "src": "/projects/marinoz/gallery/1798032775385-d2d937.webp",
+        "width": 1440,
+        "height": 860,
+        "caption": "Yacht rentals hub"
+      },
+      {
+        "src": "/projects/marinoz/gallery/1798032775514-59ff7e.webp",
+        "width": 1440,
+        "height": 860,
+        "caption": "Tours hub"
+      },
+      {
+        "src": "/projects/marinoz/gallery/1798032775686-d0bd4e.webp",
+        "width": 1440,
+        "height": 860,
+        "caption": "Destination page"
+      }
     ]
   },
   "medan-global": {
     "color": "#cf9a3c"
   },
   "rsh-meet": {
-    "color": "#23bcd4"
+    "color": "#23bcd4",
+    "images": [
+      {
+        "src": "/projects/rsh-meet/gallery/1798030619551-4b511f.webp",
+        "width": 1105,
+        "height": 2400,
+        "caption": "Dashboard: courses, classroom and quick actions"
+      },
+      {
+        "src": "/projects/rsh-meet/gallery/1798030619682-fc62fc.webp",
+        "width": 1105,
+        "height": 2400,
+        "caption": "Course progress, schedules and memberships"
+      },
+      {
+        "src": "/projects/rsh-meet/gallery/1798030620263-43a5ea.webp",
+        "width": 1105,
+        "height": 2400,
+        "caption": "Join a live classroom"
+      },
+      {
+        "src": "/projects/rsh-meet/gallery/1798030794207-9ddb28.webp",
+        "width": 1105,
+        "height": 2400,
+        "caption": "Live classroom: active speaker and raised hands"
+      },
+      {
+        "src": "/projects/rsh-meet/gallery/1798030794330-716198.webp",
+        "width": 1105,
+        "height": 2400,
+        "caption": "Instructor view: participants and controls"
+      },
+      {
+        "src": "/projects/rsh-meet/gallery/1798030794445-ddc907.webp",
+        "width": 1105,
+        "height": 2400,
+        "caption": "Instructor view: admit students from the waiting room"
+      },
+      {
+        "src": "/projects/rsh-meet/gallery/1798030794563-21072e.webp",
+        "width": 1105,
+        "height": 2400,
+        "caption": "Breakout rooms for group work"
+      },
+      {
+        "src": "/projects/rsh-meet/gallery/1798030794680-f985b0.webp",
+        "width": 1105,
+        "height": 2400,
+        "caption": "In-class chat"
+      },
+      {
+        "src": "/projects/rsh-meet/gallery/1798030794810-3a9aec.webp",
+        "width": 1105,
+        "height": 2400,
+        "caption": "Live classroom in Arabic, right to left"
+      },
+      {
+        "src": "/projects/rsh-meet/gallery/1798030619805-af8e05.webp",
+        "width": 1105,
+        "height": 2400,
+        "caption": "Exams by status"
+      },
+      {
+        "src": "/projects/rsh-meet/gallery/1798030619916-0057b8.webp",
+        "width": 1105,
+        "height": 2400,
+        "caption": "Exam result with question breakdown and AI review"
+      },
+      {
+        "src": "/projects/rsh-meet/gallery/1798030620038-78023a.webp",
+        "width": 1105,
+        "height": 2400,
+        "caption": "AI English tutor: choose a level from A1 to C2"
+      },
+      {
+        "src": "/projects/rsh-meet/gallery/1798030620152-bc7f0e.webp",
+        "width": 1105,
+        "height": 2400,
+        "caption": "Course materials library"
+      },
+      {
+        "src": "/projects/rsh-meet/gallery/1798030620400-bb50c5.webp",
+        "width": 1105,
+        "height": 2400,
+        "caption": "Dashboard in dark mode"
+      }
+    ],
+    "cover": "/projects/rsh-meet/gallery/1798030619551-4b511f.webp"
   },
   "bask": {
     "color": "#f0ab8c",
@@ -148,16 +261,168 @@
     "color": "#30246b"
   },
   "helwan-university-ebook-platform": {
-    "color": "#24508f"
+    "color": "#24508f",
+    "images": [
+      {
+        "src": "/projects/helwan-university-ebook-platform/gallery/1798032773119-7bab89.webp",
+        "width": 1400,
+        "height": 795,
+        "caption": "Professor view: upload books and follow their review status"
+      },
+      {
+        "src": "/projects/helwan-university-ebook-platform/gallery/1798032773198-a8b208.webp",
+        "width": 1400,
+        "height": 795,
+        "caption": "Admin review: approve or reject submitted books"
+      },
+      {
+        "src": "/projects/helwan-university-ebook-platform/gallery/1798032773278-2f57ed.webp",
+        "width": 1400,
+        "height": 797,
+        "caption": "Book status across publishing and faculty review"
+      },
+      {
+        "src": "/projects/helwan-university-ebook-platform/gallery/1798032773357-a57cc3.webp",
+        "width": 1400,
+        "height": 795,
+        "caption": "Course management"
+      },
+      {
+        "src": "/projects/helwan-university-ebook-platform/gallery/1798032773436-23f934.webp",
+        "width": 1400,
+        "height": 799,
+        "caption": "Built-in PDF reader"
+      },
+      {
+        "src": "/projects/helwan-university-ebook-platform/gallery/1798032773509-225cb4.webp",
+        "width": 1253,
+        "height": 866,
+        "caption": "Bulk upload of professor and course data"
+      },
+      {
+        "src": "/projects/helwan-university-ebook-platform/gallery/1798032773572-b124c0.webp",
+        "width": 1400,
+        "height": 672,
+        "caption": "Courses assigned to a professor"
+      }
+    ]
   },
   "helwan-university-student-admission": {
-    "color": "#a9c4f2"
+    "color": "#a9c4f2",
+    "images": [
+      {
+        "src": "/projects/helwan-university-student-admission/gallery/1798032773634-6c7566.webp",
+        "width": 1276,
+        "height": 805,
+        "caption": "Student login"
+      },
+      {
+        "src": "/projects/helwan-university-student-admission/gallery/1798032773763-85e969.webp",
+        "width": 1277,
+        "height": 862,
+        "caption": "Student charter to read before applying"
+      },
+      {
+        "src": "/projects/helwan-university-student-admission/gallery/1798032773866-7e7c85.webp",
+        "width": 1272,
+        "height": 862,
+        "caption": "Quiz on the student charter"
+      },
+      {
+        "src": "/projects/helwan-university-student-admission/gallery/1798032773938-698ea2.webp",
+        "width": 1262,
+        "height": 862,
+        "caption": "Application form"
+      },
+      {
+        "src": "/projects/helwan-university-student-admission/gallery/1798032774031-6337a1.webp",
+        "width": 1241,
+        "height": 821,
+        "caption": "Parent details and document upload"
+      },
+      {
+        "src": "/projects/helwan-university-student-admission/gallery/1798032774087-2580d2.webp",
+        "width": 1280,
+        "height": 676,
+        "caption": "Download the generated application"
+      },
+      {
+        "src": "/projects/helwan-university-student-admission/gallery/1798032774151-c7e6ac.webp",
+        "width": 1400,
+        "height": 651,
+        "caption": "Admin statistics by faculty"
+      },
+      {
+        "src": "/projects/helwan-university-student-admission/gallery/1798032774216-e6cf8c.webp",
+        "width": 1280,
+        "height": 782,
+        "caption": "Bulk upload of student data"
+      }
+    ]
   },
   "helwan-university-student-interview": {
-    "color": "#e98a9d"
+    "color": "#e98a9d",
+    "images": [
+      {
+        "src": "/projects/helwan-university-student-interview/gallery/1798032774292-e0b1fb.webp",
+        "width": 1241,
+        "height": 821,
+        "caption": "Applicant details and document upload"
+      },
+      {
+        "src": "/projects/helwan-university-student-interview/gallery/1798032774353-33ccc5.webp",
+        "width": 1277,
+        "height": 776,
+        "caption": "Waiting for an interview date"
+      },
+      {
+        "src": "/projects/helwan-university-student-interview/gallery/1798032774411-4affcd.webp",
+        "width": 1277,
+        "height": 663,
+        "caption": "Interview date confirmed"
+      },
+      {
+        "src": "/projects/helwan-university-student-interview/gallery/1798032774471-bd9cf1.webp",
+        "width": 1400,
+        "height": 647,
+        "caption": "Admin scheduling overview"
+      },
+      {
+        "src": "/projects/helwan-university-student-interview/gallery/1798032774545-aebdcb.webp",
+        "width": 1400,
+        "height": 949,
+        "caption": "Schedule and print interview lists by day"
+      }
+    ]
   },
   "helwan-university-student-id-card": {
-    "color": "#f2cb4e"
+    "color": "#f2cb4e",
+    "images": [
+      {
+        "src": "/projects/helwan-university-student-id-card/gallery/1798032774604-2d9f47.webp",
+        "width": 1400,
+        "height": 642,
+        "caption": "Bulk upload of student data"
+      },
+      {
+        "src": "/projects/helwan-university-student-id-card/gallery/1798032775009-d8e2fb.webp",
+        "width": 1400,
+        "height": 644,
+        "caption": "Admin management"
+      },
+      {
+        "src": "/projects/helwan-university-student-id-card/gallery/1798032775109-1a8e50.webp",
+        "width": 1400,
+        "height": 637,
+        "caption": "Add an admin with edit and delete permissions"
+      },
+      {
+        "src": "/projects/helwan-university-student-id-card/gallery/1798032775184-a718a9.webp",
+        "width": 1400,
+        "height": 646,
+        "caption": "Clear student data by faculty and year"
+      }
+    ]
   },
   "sleep-of-woodlands": {
     "color": "#4a4470"
