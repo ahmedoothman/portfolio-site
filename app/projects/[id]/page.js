@@ -41,6 +41,7 @@ export default async function ProjectDetail({ params }) {
   const index = projects.findIndex((p) => p.id === params.id);
   if (index < 0) notFound();
   const project = projects[index];
+  const previous = projects[(index - 1 + projects.length) % projects.length];
   const next = projects[(index + 1) % projects.length];
 
   return (
@@ -49,11 +50,12 @@ export default async function ProjectDetail({ params }) {
         <SiteHeader data={data.general} />
         <div className='project-top'>
           <div>
+            <Link href='/#work' className='back'>All projects</Link>
             <h1 dir='auto'>{project.name}</h1>
             <p className='lead'>{project.shortDescription}</p>
             <Links links={project.links} />
           </div>
-          <Device image={project.cover} alt={`${project.name} preview`} sizes='(max-width: 900px) 90vw, 60vw' priority />
+          <Device image={project.cover} alt={`${project.name} preview`} sizes='(max-width: 760px) 90vw, 620px' priority />
         </div>
       </div>
       <main>
@@ -91,10 +93,14 @@ export default async function ProjectDetail({ params }) {
             ))}
           </section>
         )}
-        <Link href={`/projects/${next.id}`} className='next' style={{ background: next.color, color: next.ink }}>
-          <span>Next project</span>
-          <strong dir='auto'>{next.name}</strong>
-        </Link>
+        <nav className='pager' aria-label='Projects'>
+          <Link href={`/projects/${previous.id}`}>
+            Previous<strong>{previous.name}</strong>
+          </Link>
+          <Link href={`/projects/${next.id}`}>
+            Next<strong>{next.name}</strong>
+          </Link>
+        </nav>
       </main>
       <Contact data={data.general} />
     </>

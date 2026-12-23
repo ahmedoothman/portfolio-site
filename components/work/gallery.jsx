@@ -25,7 +25,7 @@ export default function Gallery({ images, name }) {
                 width={image.width}
                 height={image.height}
                 alt={label(image, i)}
-                sizes='(max-width: 760px) 86vw, 900px'
+                sizes='(max-width: 760px) 86vw, 750px'
               />
             </button>
             {image.caption && <figcaption dir='auto'>{image.caption}</figcaption>}

@@ -9,16 +9,9 @@ const FILTERS = [
   ['Web', (p) => p.web],
 ];
 
-function availability(project) {
-  const links = [...project.links, ...project.apps.flatMap((app) => app.links)];
-  const labels = [
-    ...new Set(
-      links
-        .filter((l) => !l.offline && ['Live site', 'App Store', 'Google Play'].includes(l.label))
-        .map((l) => l.label)
-    ),
-  ];
-  return labels.length ? labels.join(', ') : 'Case study';
+function kind({ mobile, web }) {
+  if (mobile && web) return 'Mobile app and web';
+  return mobile ? 'Mobile app' : 'Web';
 }
 
 export default function Work({ projects }) {
@@ -28,7 +21,7 @@ export default function Work({ projects }) {
   return (
     <section id='work' className='band'>
       <div className='section-head'>
-        <h2>Work</h2>
+        <h2>Projects</h2>
         <div className='filters' role='group' aria-label='Filter projects'>
           {FILTERS.map(([name, test]) => (
             <button key={name} aria-pressed={name === active} onClick={() => setActive(name)}>
@@ -44,12 +37,12 @@ export default function Work({ projects }) {
               <Device
                 image={project.cover}
                 alt=''
-                sizes='(max-width: 760px) 90vw, 900px'
+                sizes='360px'
               />
             </span>
             <span className='card-text'>
               <h3 dir='auto'>{project.name}</h3>
-              <small>{availability(project)}</small>
+              <small>{kind(project)}</small>
               <p>{project.shortDescription}</p>
             </span>
           </Link>

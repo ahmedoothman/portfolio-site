@@ -1,6 +1,7 @@
 {
   "milestoneng": {
-    "color": "#2f93a5"
+    "color": "#2f93a5",
+    "offline": []
   },
   "quran-app": {
     "color": "#e8c66b"
@@ -9,18 +10,49 @@
     "color": "#4cb963",
     "images": [
       {
-        "src": "/projects/mrkoon/gallery/1798034531307-df2c29.webp",
-        "width": 2000,
-        "height": 1125,
-        "caption": "The mobile app on the new website"
+        "src": "/projects/mrkoon/gallery/1798035196234-353e00.webp",
+        "width": 1024,
+        "height": 2042,
+        "caption": "App home"
       },
       {
-        "src": "/projects/mrkoon/gallery/1798034531451-89de1a.webp",
-        "width": 2000,
-        "height": 1125,
-        "caption": "How the scrap auctions work"
+        "src": "/projects/mrkoon/gallery/1798035196235-1a479a.webp",
+        "width": 1080,
+        "height": 2347,
+        "caption": "Home with upcoming auctions"
+      },
+      {
+        "src": "/projects/mrkoon/gallery/1798035196236-37311f.webp",
+        "width": 1080,
+        "height": 2347,
+        "caption": "Bid history and inspection requests"
+      },
+      {
+        "src": "/projects/mrkoon/gallery/1798035196237-2050e8.webp",
+        "width": 1080,
+        "height": 2347,
+        "caption": "Insights and auction details"
+      },
+      {
+        "src": "/projects/mrkoon/gallery/1798035196238-c4f78a.webp",
+        "width": 1080,
+        "height": 2347,
+        "caption": "Orders and order details"
+      },
+      {
+        "src": "/projects/mrkoon/gallery/1798035196239-6b29bf.webp",
+        "width": 1080,
+        "height": 2347,
+        "caption": "Order tracking"
+      },
+      {
+        "src": "/projects/mrkoon/gallery/1798035196240-315925.webp",
+        "width": 1080,
+        "height": 1920,
+        "caption": "Item details and quick order"
       }
-    ]
+    ],
+    "cover": "/projects/mrkoon/gallery/1798035196239-6b29bf.webp"
   },
   "marinoz": {
     "color": "#3f8cf0",
@@ -107,7 +139,64 @@
     "cover": "/projects/marinoz/gallery/1798034529723-89c853.webp"
   },
   "medan-global": {
-    "color": "#cf9a3c"
+    "color": "#cf9a3c",
+    "images": [
+      {
+        "src": "/projects/medan-global/gallery/1798036557338-b4e5a9.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Home"
+      },
+      {
+        "src": "/projects/medan-global/gallery/1798036557339-bbfb26.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Choose racing or horse beauty"
+      },
+      {
+        "src": "/projects/medan-global/gallery/1798036557340-982fdc.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Racing seasons and championships"
+      },
+      {
+        "src": "/projects/medan-global/gallery/1798036557341-04db64.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Race day program"
+      },
+      {
+        "src": "/projects/medan-global/gallery/1798036557342-473beb.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Race details"
+      },
+      {
+        "src": "/projects/medan-global/gallery/1798036557343-070156.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Season points for jockeys"
+      },
+      {
+        "src": "/projects/medan-global/gallery/1798036557344-d363de.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Owner points breakdown"
+      },
+      {
+        "src": "/projects/medan-global/gallery/1798036557345-b811eb.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Auctions calendar"
+      },
+      {
+        "src": "/projects/medan-global/gallery/1798036557346-02e5a4.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Media and news"
+      }
+    ],
+    "cover": "/projects/medan-global/gallery/1798036557338-b4e5a9.webp"
   },
   "rsh-meet": {
     "color": "#23bcd4",
@@ -241,7 +330,8 @@
         "height": 2400,
         "caption": "English and Arabic language options"
       }
-    ]
+    ],
+    "cover": "/projects/bask/gallery/1798034529300-28d9db.webp"
   },
   "wasel": {
     "color": "#f39345",
@@ -324,12 +414,49 @@
     "color": "#30246b",
     "images": [
       {
-        "src": "/projects/incompass/gallery/1798034531608-f793b6.webp",
-        "width": 2000,
-        "height": 1125,
-        "caption": "Services overview"
+        "src": "/projects/incompass/gallery/1798035196242-b3b037.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Property list"
+      },
+      {
+        "src": "/projects/incompass/gallery/1798035196243-812629.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Properties on the map"
+      },
+      {
+        "src": "/projects/incompass/gallery/1798035196244-d3a9db.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Property details"
+      },
+      {
+        "src": "/projects/incompass/gallery/1798035196245-7400a1.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Location and amenities"
+      },
+      {
+        "src": "/projects/incompass/gallery/1798035196246-6ab960.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Filter by price, area and rooms"
+      },
+      {
+        "src": "/projects/incompass/gallery/1798035196247-b9a893.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Saved properties"
+      },
+      {
+        "src": "/projects/incompass/gallery/1798035196248-90844a.webp",
+        "width": 1080,
+        "height": 2340,
+        "caption": "Notifications"
       }
-    ]
+    ],
+    "cover": "/projects/incompass/gallery/1798035196242-b3b037.webp"
   },
   "helwan-university-ebook-platform": {
     "color": "#24508f",

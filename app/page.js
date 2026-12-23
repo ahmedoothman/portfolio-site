@@ -8,7 +8,7 @@ import Contact from '@/components/contact';
 import { getData, getProjects } from '@/lib/portfolio';
 
 // Projects whose covers stand along the bottom of the hero, left to right.
-const HERO = ['InCompass', 'rsh-meet', 'marinoz', 'wasel', 'milestoneng'];
+const HERO = ['rsh-meet', 'marinoz', 'milestoneng', 'InCompass', 'wasel'];
 
 export default async function Home() {
   const [data, projects] = await Promise.all([getData(), getProjects()]);
@@ -27,7 +27,7 @@ export default async function Home() {
         <div className='lineup'>
           {hero.map((p) => (
             <Link key={p.id} href={`/projects/${p.id}`} className={deviceKind(p.cover)} aria-label={p.name}>
-              <Device image={p.cover} alt='' sizes='(max-width: 760px) 70vw, 40vw' priority />
+              <Device image={p.cover} alt='' sizes='380px' priority />
             </Link>
           ))}
         </div>

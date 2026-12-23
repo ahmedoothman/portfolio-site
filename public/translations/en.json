@@ -200,7 +200,7 @@
       "name": "Mrkoon",
       "shortDescription": "A digital platform connecting scrap traders with companies that have surplus materials, production waste, or industrial scrap.",
       "description": "Mrkoon is a digital platform in the region connecting scrap traders with companies that have surplus materials, production waste, or industrial scrap. Whether you're a factory, hotel, mall, or school, you can list your scrap for sale either directly or via auction and instantly reach thousands of verified buyers. The platform streamlines the scrap trading process by providing a trusted marketplace where sellers can maximize returns on surplus materials and buyers can easily source the materials they need.",
-      "mainImage": "/projects/mrkoon/card-image.png",
+      "mainImage": "/projects/mrkoon/gallery/1798035196234-353e00.webp",
       "technologies": [
         "React",
         "React Native",
@@ -277,12 +277,19 @@
     {
       "id": "rsh-meet",
       "name": "RSH Meet",
-      "shortDescription": "Official meeting platform for RealSoftHouse instructors and students, designed for online learning and internal communication.",
-      "description": "RSH Meet (RealSoftHouse Meet) is the official, dedicated meeting platform for RealSoftHouse instructors and students. Designed specifically for online learning and internal communication, it provides a reliable, secure environment for hosting and attending digital lectures. This app equips instructors with all the essential tools they need to manage their online classrooms effectively, ensuring a focused and interactive educational experience seamlessly from mobile devices.",
+      "shortDescription": "The RealSoftHouse learning app: live online classrooms, courses, exams, study materials and an AI English tutor, in English and Arabic.",
+      "description": "RSH Meet is the official mobile app of RealSoftHouse for iOS and Android. It started as a meeting app and has grown into a full student portal. Students follow their courses and schedules, take exams and review the results with AI feedback, open study materials, track payments, and practise English by text or voice with an AI tutor covering levels A1 to C2. Live classrooms run on LiveKit, with a waiting room, chat, hand raising, screen sharing, breakout rooms, recording and picture-in-picture. The app also includes a student referral program and a separate affiliate portal with its own wallet. Version 4 brought a full redesign with light and dark themes, Arabic with right-to-left layouts, and over-the-air updates.",
       "mainImage": "/projects/rsh-meet/app-preview.png",
       "technologies": [
         "React Native",
-        "Redux"
+        "TypeScript",
+        "LiveKit (WebRTC)",
+        "Zustand",
+        "NativeWind",
+        "Reanimated",
+        "i18next (English / Arabic RTL)",
+        "Firebase (FCM / Analytics / Crashlytics)",
+        "Hot Updater OTA"
       ],
       "stars": "0",
       "websiteUrl": "https://realsofthouse.com",
@@ -291,7 +298,7 @@
       "mobileApps": [
         {
           "name": "Mobile App",
-          "description": "The official meeting platform for RealSoftHouse instructors and students to host and attend digital lectures with classroom management tools.",
+          "description": "Live classes, courses, exams, materials and AI English practice for RealSoftHouse students, with classroom controls for instructors.",
           "apkUrl": "",
           "playStoreUrl": "https://play.google.com/store/apps/details?id=com.meetrsh&hl=en",
           "appStoreUrl": "https://apps.apple.com/us/app/rsh-meet/id6765725459",
@@ -303,16 +310,15 @@
     {
       "id": "bask",
       "name": "Bask Hospitality",
-      "shortDescription": "Bask is a comprehensive vacation rental platform connecting property owners with travelers seeking seaside accommodations.",
-      "description": "Bask is a multi-platform vacation rental marketplace that specializes in seaside properties for summer vacations. Property owners can list their units through an intuitive owner dashboard, where they submit detailed property information and amenities. The admin dashboard allows administrators to review and approve property listings before they become visible on the platform. Users can explore available properties through a responsive website and mobile application, utilizing advanced filtering options to find their perfect vacation spot. The platform includes comprehensive booking management, secure payment processing with multiple payment methods, user profile management, FAQ sections, push notifications, admin chat support, refund request handling, and account management features. The system ensures a seamless experience across web and mobile platforms for both property owners and vacation seekers.",
-      "mainImage": "/projects/bask/card-image.png",
+      "shortDescription": "A React Native app for finding and booking seaside vacation rentals.",
+      "description": "Bask is a marketplace for seaside vacation rentals. I built its mobile app in React Native. Travelers search and filter properties, book and pay with several payment methods, manage their profile and refund requests, receive push notifications and chat with support, in English and Arabic. The company website was a separate product and is not part of my work.",
+      "mainImage": "/projects/bask/gallery/1798034529300-28d9db.webp",
       "technologies": [
-        "React",
-        "Tailwind CSS",
         "React Native",
-        "Redux"
+        "Redux",
+        "React Native Paper"
       ],
-      "liveUrl": "https://baskeg.com/",
+      "websiteUrl": "https://baskeg.com/",
       "stars": "0",
       "mobileApps": [
         {
@@ -322,7 +328,7 @@
           "playStoreUrl": "",
           "appStoreUrl": "",
           "demoVideoUrl": "https://drive.google.com/file/d/1LKF3IZLMAtqiQMB35L6JZqFwQbAd2SPc/view?usp=drive_link",
-          "screenshots": "https://drive.google.com/drive/u/1/folders/1blbrt8R0HrBvlJ7OUMAl5FjSo_qXKhDv"
+          "screenshots": []
         }
       ]
     },
@@ -345,22 +351,26 @@
           "playStoreUrl": "",
           "appStoreUrl": "",
           "demoVideoUrl": "https://drive.google.com/file/d/1gd5CzBctpW5rDbemeGbKnfRMhfUj35mZ/view?usp=drive_link",
-          "screenshots": "https://drive.google.com/drive/folders/1YsnfJz4thF4cvc1qcf1F5owADSQfhKjy?usp=drive_link"
+          "screenshots": []
         }
       ]
     },
     {
       "id": "InCompass",
       "name": "Incompass",
-      "shortDescription": "InCompass is a real estate platform where organizations showcase and market new property developments in Egypt.",
-      "description": "InCompass is a comprehensive real estate platform designed for property developers and organizations to showcase their new construction projects across Egypt. The platform allows organizations to list detailed information about their property units, including specifications, pricing, locations, and project timelines. Users can browse through various new developments, compare different properties, and request quotes directly from developers. The platform serves as a bridge between property developers and potential buyers, providing a streamlined way to discover and inquire about new construction projects in the Egyptian real estate market.",
-      "mainImage": "/projects/incompass/card-image.png",
+      "shortDescription": "A React Native app for finding new property developments in Egypt, on a map or in a list.",
+      "description": "Incompass is a real estate app for new developments across Egypt. I built the mobile app in React Native. Buyers browse properties on a clustered map or in a list, filter by price, area, rooms and amenities, save favourites, get notifications and contact the developer by request form or WhatsApp, in English and Arabic. The company website is linked for context and is not part of my work. The screenshots show sample listings.",
+      "mainImage": "/projects/incompass/gallery/1798035196242-b3b037.webp",
       "technologies": [
-        "React",
         "React Native",
-        "Redux"
+        "Redux Toolkit",
+        "React Query",
+        "Google Maps",
+        "Firebase Cloud Messaging",
+        "React Native Paper",
+        "i18next (English / Arabic RTL)"
       ],
-      "liveUrl": "https://incompassonline.com/",
+      "websiteUrl": "https://incompassonline.com/",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.incompassonline",
       "stars": "0"
     },
